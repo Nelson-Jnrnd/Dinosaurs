@@ -1,0 +1,101 @@
+{
+  "name": "Apatosaurus",
+  "rank": "genus",
+  "meaning_of_name": "deceptive lizard",
+  "short_description": "A massive long-necked sauropod from Late Jurassic North America, 21–23 m long, best known for its century-long confusion with Brontosaurus.",
+  "classification": {
+    "main_group": "Sauropod",
+    "subgroup": "Diplodocid",
+    "family_or_clade": "Diplodocidae"
+  },
+  "time": {
+    "period": "Late Jurassic",
+    "epoch_or_stage": "late Kimmeridgian to early Tithonian",
+    "age_mya": {
+      "from": 152.0,
+      "to": 151.0
+    }
+  },
+  "locations": [
+    {
+      "continent": "North America",
+      "country": "USA",
+      "region": "Colorado, Oklahoma, New Mexico, Wyoming, Utah",
+      "formation": "Morrison Formation"
+    }
+  ],
+  "size": {
+    "length_m": 22,
+    "height_m": null,
+    "mass_kg": {
+      "min": 16400,
+      "max": 22400
+    },
+    "size_category": "giant"
+  },
+  "body_plan": {
+    "posture": "quadrupedal",
+    "locomotion": "slow walker",
+    "body_type": "long-necked sauropod",
+    "notable_features": [
+      "very long neck with stout, robust vertebrae",
+      "long whip-like tail (~54% of total body length)",
+      "massive barrel-shaped body with unusually deep chest",
+      "four pillar-like legs with very stout femora",
+      "small head with spatulate peg-like teeth",
+      "single claw on each forelimb, three claws on each hindlimb",
+      "air-sac system lightening the vertebrae (like birds)"
+    ]
+  },
+  "diet": "herbivore — non-selective ground-level browser",
+  "ecology": {
+    "habitat": "floodplains, river channels, and swampy lowlands of the Morrison Formation; semi-arid with distinct wet and dry seasons",
+    "lifestyle": "ground-level browser on ferns, cycadeoids, seed ferns, horsetails, and possibly riverbank plants; possibly more solitary than other Morrison sauropods; trackways suggest a daily range of 25–40 km",
+    "possible_behaviors": [
+      "non-selective low browsing on ferns and horsetails",
+      "tail used as a whip (cracking sound estimated at over 200 dB) or as a tactile organ for group cohesion",
+      "neck possibly used for intraspecific combat",
+      "rearing on hindlimbs to reach higher vegetation (forelimb claw may have helped grip tree trunks)"
+    ]
+  },
+  "related_taxa": [
+    "Brontosaurus",
+    "Diplodocus",
+    "Barosaurus",
+    "Supersaurus",
+    "Brachiosaurus",
+    "Camarasaurus"
+  ],
+  "tags": [
+    "Sauropod",
+    "Diplodocid",
+    "Late Jurassic",
+    "North America",
+    "Morrison Formation",
+    "long neck",
+    "giant herbivore",
+    "Brontosaurus",
+    "whip tail"
+  ],
+  "images": {
+    "main": {
+      "url": null,
+      "caption": "Mounted A. louisae (specimen CM 3018), Carnegie Museum of Natural History",
+      "source": "https://en.wikipedia.org/wiki/Apatosaurus",
+      "credit": null,
+      "license": null
+    },
+    "additional": []
+  },
+  "learning_notes": [
+    "Brontosaurus was synonymised with Apatosaurus in 1903, then reinstated as a separate genus in 2015 after Tschopp et al. compared 477 morphological features across 81 dinosaur individuals and found 13+ consistent differences.",
+    "Its tail was roughly 54% of total body length and may have cracked like a bullwhip at over 200 dB — louder than a cannon — though some researchers now think it was used as a tactile sensory organ instead.",
+    "It was the second most common sauropod in the Morrison Formation ecosystem after Camarasaurus, and may have been more solitary than other Morrison dinosaurs.",
+    "The skull was a long-running mystery: museums mounted Camarasaurus skulls on Apatosaurus skeletons for decades until 1979, when the Carnegie Museum finally put the correct Diplodocus-like skull on its mount."
+  ],
+  "source": {
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Apatosaurus",
+    "retrieved_at": "2026-06-01",
+    "notes": "Extracted from Wikipedia PDF provided by user (32 pages). Size figures based on specimen CM 3018 (A. louisae); some specimens of A. ajax may reach ~30 m and ~33 t."
+  }
+}
