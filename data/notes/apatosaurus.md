@@ -1,56 +1,62 @@
 # Apatosaurus
 
-**Quick profile:** A giant long-necked plant-eater from Late Jurassic North America, up to ~21 m long and weighing around 17–25 tonnes. Better known to many people as "Brontosaurus" — a name that was lost for a century and then officially brought back in 2015.
+**Quick profile:** A giant long-necked plant-eater from Late Jurassic North America, 21–23 m long and weighing around 16–22 tonnes (average). It is the animal that was once universally called "Brontosaurus" — a name scrapped in 1903 and officially brought back in 2015.
 
 ## Classification
 
 - **Main group:** Sauropod
 - **Subgroup:** Diplodocid
-- **Family:** Diplodocidae
+- **Family:** Diplodocidae (subfamily Apatosaurinae)
 
 ## Time and place
 
-- **Period:** Late Jurassic (Kimmeridgian–Tithonian), roughly 154–150 million years ago
-- **Where:** Western USA — Colorado, Utah, Wyoming, Oklahoma
-- **Formation:** Morrison Formation
+- **Period:** Late Jurassic (late Kimmeridgian to early Tithonian), roughly 152–151 million years ago
+- **Where:** Western USA — Colorado, Oklahoma, New Mexico, Wyoming, Utah
+- **Formation:** Morrison Formation (a semi-arid floodplain environment with distinct wet and dry seasons)
 
 ## Size
 
-- Length: ~21 m
-- Hip height: ~4.5 m
-- Mass: approximately 17,000–25,000 kg
+- Average length: ~21–23 m (based on specimen CM 3018, A. louisae)
+- Average mass: approximately 16,400–22,400 kg
+- Some A. ajax specimens (e.g. OMNH 1670) may have reached ~30 m and ~33 t, potentially rivalling the largest titanosaurs
 
-One of the heavier diplodocids, though lighter than titanosaur sauropods like Patagotitan.
+Apatosaurus is heavier and more robust than Diplodocus despite a similar body plan — stockier leg bones and a notably deeper chest set it apart.
 
 ## Body and lifestyle
 
-Apatosaurus had the classic sauropod build: four pillar-like legs, a massive barrel-shaped body, a very long neck, and a long whip-like tail. Its head was small and narrow, with peg-like teeth suited for stripping vegetation. The neck was probably held roughly horizontal rather than raised giraffe-style, suggesting it browsed low to the ground — ferns, cycads, and horsetails.
+Classic sauropod build with four pillar-like legs, a massive barrel-shaped body, a very long neck with stout, robust vertebrae, and a long whip-like tail (~54% of total body length). Its head was small and narrow with spatulate (chisel-like) teeth suited to stripping vegetation — not grinding it.
 
-Movement was slow and deliberate. Its sheer size was likely its main defence against predators like Allosaurus, which shared the same Morrison ecosystem.
+A distinctive feature: like birds, Apatosaurus had an air-sac system inside its vertebrae to reduce weight. It had a single large claw on each forelimb (possibly used to grip tree trunks when rearing) and three claws on each hindlimb.
 
 ## Diet and ecology
 
-Herbivore. Likely browsed close to ground level across floodplains and river valleys. The Morrison Formation was a semi-arid landscape with seasonal floods — a bit like modern Africa. Apatosaurus may have moved in groups across this landscape.
+Herbivore. Evidence from snout shape and tooth microwear suggests Apatosaurus was a **non-selective ground-level browser** — eating whatever was available at low heights: ferns, cycadeoids, seed ferns, horsetails, and possibly submerged riverbank plants. It was not a high browser like a giraffe.
+
+It was the **second most common sauropod** in the Morrison Formation after Camarasaurus, but may have been more solitary than other Morrison dinosaurs. Trackways suggest a daily range of 25–40 km and a potential top speed of 20–30 km/h.
+
+The Morrison Formation was a rich ecosystem: Apatosaurus shared it with Allosaurus, Camarasaurus, Diplodocus, Brachiosaurus, Stegosaurus, and Ceratosaurus among others. Allosaurus was the apex predator and accounted for 70–75% of theropod specimens found.
 
 ## Why it matters for learning
 
-- **The Brontosaurus story:** "Brontosaurus" was named by O.C. Marsh in 1879, but in 1903 Elmer Riggs concluded it was just a grown-up Apatosaurus and the name was scrapped. Then in 2015, a large study by Tschopp, Mateus, and Benson found enough differences to reinstate Brontosaurus as its own genus. It's a great example of how taxonomy actually works — names change as more fossils are found.
-- **Morrison Formation context:** Apatosaurus lived alongside Stegosaurus, Allosaurus, Diplodocus, and Brachiosaurus. Learning one Morrison dinosaur gives you a window into the whole ecosystem.
-- **Neck posture debate:** The idea that sauropods held their necks nearly horizontal (rather than up like giraffes) has changed how scientists think about their diet and metabolism.
+- **The Brontosaurus story in detail:** Brontosaurus was named by O.C. Marsh in 1879. In 1903, Elmer Riggs found that its defining features were actually just signs of maturity and that it was the same animal as Apatosaurus (the older name). Museums kept using Brontosaurus informally — most famously the American Museum of Natural History, which defied Riggs and labeled its mount Brontosaurus. In 2015, Tschopp, Mateus & Benson compared **477 morphological features across 81 dinosaur individuals** and found enough consistent differences (notably the much wider, more robust neck of Apatosaurus vs. Brontosaurus) to reinstate Brontosaurus as its own genus.
+- **The skull mystery:** For decades, every Apatosaurus skeleton in a museum had the wrong skull — a Camarasaurus skull. The correct Diplodocus-like skull wasn't officially mounted until **October 20, 1979** at the Carnegie Museum. This is a great reminder that museum mounts can be wrong for a very long time.
+- **Tail as a whip:** Computer simulations suggest the tail tip could crack like a bullwhip at over **200 decibels** (comparable to a cannon). More recent work questions this and suggests the tail may have been used as a tactile organ to keep group members in contact while migrating.
+- **Neck posture debate:** It's still debated whether Apatosaurus held its neck roughly horizontal (suited to low browsing) or angled upward (like most living tetrapods do in an alert posture). Both positions have scientific support.
 
 ## Related dinosaurs
 
-- **Brontosaurus** — closest relative, recently split back into its own genus
-- **Diplodocus** — similar body plan but lighter and with a longer, lower skull
-- **Barosaurus** — another North American diplodocid
-- **Brachiosaurus** — Morrison Formation contemporary with a very different body plan (tall, giraffe-like neck angle)
-- **Supersaurus** — an even larger diplodocid
+- **Brontosaurus** — closest relative, recently reinstated; has a notably narrower and less robust neck
+- **Diplodocus** — similar overall body plan but lighter, with a lower and flatter skull
+- **Barosaurus** — another North American diplodocid, with an even longer neck
+- **Supersaurus** — a larger diplodocid in the same subfamily (Apatosaurinae)
+- **Camarasaurus** — the most common Morrison sauropod; different family but often confused with Apatosaurus (its skull was mistakenly put on Apatosaurus mounts for decades)
 
 ## Image notes
 
-No image downloaded. Main image available on Wikipedia: https://en.wikipedia.org/wiki/Apatosaurus
+No image downloaded. Main reference image: mounted A. louisae (specimen CM 3018), Carnegie Museum of Natural History. See Wikipedia for skeletal diagrams and size comparisons.
 
 ## Source
 
 Wikipedia: https://en.wikipedia.org/wiki/Apatosaurus
-Profile built: 2026-06-01 (from training knowledge; Wikipedia page was inaccessible during session — verify numerical values when possible)
+Profile extracted from Wikipedia PDF, 2026-06-01.
+Size figures refer to specimen CM 3018 (A. louisae) unless noted otherwise.

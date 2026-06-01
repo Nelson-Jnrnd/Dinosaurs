@@ -22,14 +22,14 @@ Possible next dinosaur:
 ### 2026-06-01 — Apatosaurus
 
 Learned:
-- "Brontosaurus" was synonymised with Apatosaurus in 1903, then officially reinstated as a separate genus in 2015 — a real example of how dinosaur taxonomy shifts as more fossils accumulate.
-- Apatosaurus likely held its neck nearly horizontal rather than raised high, suggesting it browsed low-growing vegetation rather than treetops.
-- The Morrison Formation where it lived also contained Stegosaurus, Allosaurus, Diplodocus, and Brachiosaurus — one of the richest Late Jurassic ecosystems known.
+- The Brontosaurus split was rigorous: Tschopp et al. (2015) compared 477 morphological features across 81 individuals and found Apatosaurus has a much wider and more robust neck than Brontosaurus — that's the key physical difference.
+- Museums mounted the wrong skull (Camarasaurus) on every Apatosaurus skeleton for decades; the correct Diplodocus-like skull wasn't officially displayed until October 20, 1979 at the Carnegie Museum.
+- Apatosaurus was a non-selective ground-level browser eating ferns, horsetails, and cycadeoids — not a high browser — and its tail (~54% of body length) may have cracked like a bullwhip at over 200 dB.
 
 Follow-up question:
-- What exactly were the anatomical differences that Tschopp et al. (2015) used to split Brontosaurus back out from Apatosaurus?
+- Was Apatosaurus really more solitary than other Morrison sauropods, and what fossil evidence supports that idea?
 
 Possible next dinosaur:
-- Diplodocus (very close relative, different skull shape — good comparison)
-- Brontosaurus (the newly reinstated cousin — why were they split?)
-- Allosaurus (apex predator sharing the same Morrison Formation ecosystem)
+- Brontosaurus (reinstated cousin — compare the neck proportions directly)
+- Diplodocus (very similar body plan but lighter skull and different teeth)
+- Allosaurus (apex predator of the same Morrison Formation ecosystem)
