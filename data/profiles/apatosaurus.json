@@ -1,0 +1,96 @@
+{
+  "name": "Apatosaurus",
+  "rank": "genus",
+  "meaning_of_name": "deceptive lizard",
+  "short_description": "A massive long-necked sauropod from Late Jurassic North America, once famous as 'Brontosaurus' before that name was reassigned.",
+  "classification": {
+    "main_group": "Sauropod",
+    "subgroup": "Diplodocid",
+    "family_or_clade": "Diplodocidae"
+  },
+  "time": {
+    "period": "Late Jurassic",
+    "epoch_or_stage": "Kimmeridgian to Tithonian",
+    "age_mya": {
+      "from": 154.0,
+      "to": 150.0
+    }
+  },
+  "locations": [
+    {
+      "continent": "North America",
+      "country": "USA",
+      "region": "Colorado, Utah, Wyoming, Oklahoma",
+      "formation": "Morrison Formation"
+    }
+  ],
+  "size": {
+    "length_m": 21,
+    "height_m": 4.5,
+    "mass_kg": {
+      "min": 17000,
+      "max": 25000
+    },
+    "size_category": "giant"
+  },
+  "body_plan": {
+    "posture": "quadrupedal",
+    "locomotion": "slow walker",
+    "body_type": "long-necked sauropod",
+    "notable_features": [
+      "extremely long neck",
+      "long whip-like tail",
+      "massive barrel-shaped body",
+      "four pillar-like legs",
+      "small head with peg-like teeth"
+    ]
+  },
+  "diet": "herbivore",
+  "ecology": {
+    "habitat": "floodplains and river valleys of Late Jurassic North America",
+    "lifestyle": "large ground-level browser, likely moving slowly through open or semi-open vegetation",
+    "possible_behaviors": [
+      "low-level browsing on ferns and cycads",
+      "possible herd movement",
+      "using tail as a whip for defence"
+    ]
+  },
+  "related_taxa": [
+    "Brontosaurus",
+    "Diplodocus",
+    "Barosaurus",
+    "Brachiosaurus",
+    "Supersaurus"
+  ],
+  "tags": [
+    "Sauropod",
+    "Diplodocid",
+    "Late Jurassic",
+    "North America",
+    "Morrison Formation",
+    "long neck",
+    "giant herbivore",
+    "Brontosaurus"
+  ],
+  "images": {
+    "main": {
+      "url": null,
+      "caption": null,
+      "source": "https://en.wikipedia.org/wiki/Apatosaurus",
+      "credit": null,
+      "license": null
+    },
+    "additional": []
+  },
+  "learning_notes": [
+    "Apatosaurus and Brontosaurus were considered the same animal for over a century — Brontosaurus was synonymised with Apatosaurus in 1903, then officially reinstated as a separate genus in 2015.",
+    "Its neck was likely held nearly horizontal rather than raised high, which changes how we imagine it browsing.",
+    "The Morrison Formation also contains Stegosaurus, Allosaurus, Diplodocus, and Brachiosaurus — making it the richest Late Jurassic ecosystem in North America.",
+    "Its name means 'deceptive lizard' because O.C. Marsh initially confused its chevron bones with those of a mosasaur."
+  ],
+  "source": {
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Apatosaurus",
+    "retrieved_at": "2026-06-01",
+    "notes": "Built from training knowledge; Wikipedia page returned 403 during fetch. Verify numerical values against Wikipedia when access is available."
+  }
+}
