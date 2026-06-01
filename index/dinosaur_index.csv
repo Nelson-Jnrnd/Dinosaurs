@@ -1,0 +1,2 @@
+name,main_group,subgroup,period,age_from_mya,age_to_mya,countries,formation,diet,length_m,mass_min_kg,mass_max_kg,body_type,tags,profile_path,note_path,source_url
+Gallimimus,Theropod,Ornithomimosaur,Late Cretaceous,70.6,66.0,Mongolia,Nemegt Formation,probably omnivorous or herbivorous,6,400,490,ostrich-like runner,"Theropod; Ornithomimosaur; Late Cretaceous; Mongolia; Nemegt Formation; fast runner; bird-like dinosaur; toothless beak",examples/gallimimus.example.json,examples/gallimimus.example.md,https://en.wikipedia.org/wiki/Gallimimus

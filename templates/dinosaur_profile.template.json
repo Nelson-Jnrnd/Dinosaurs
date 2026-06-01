@@ -1,0 +1,66 @@
+{
+  "name": "",
+  "rank": "genus",
+  "meaning_of_name": null,
+  "short_description": "",
+  "classification": {
+    "main_group": null,
+    "subgroup": null,
+    "family_or_clade": null
+  },
+  "time": {
+    "period": null,
+    "epoch_or_stage": null,
+    "age_mya": {
+      "from": null,
+      "to": null
+    }
+  },
+  "locations": [
+    {
+      "continent": null,
+      "country": null,
+      "region": null,
+      "formation": null
+    }
+  ],
+  "size": {
+    "length_m": null,
+    "height_m": null,
+    "mass_kg": {
+      "min": null,
+      "max": null
+    },
+    "size_category": null
+  },
+  "body_plan": {
+    "posture": null,
+    "locomotion": null,
+    "body_type": null,
+    "notable_features": []
+  },
+  "diet": null,
+  "ecology": {
+    "habitat": null,
+    "lifestyle": null,
+    "possible_behaviors": []
+  },
+  "related_taxa": [],
+  "tags": [],
+  "images": {
+    "main": {
+      "url": null,
+      "caption": null,
+      "source": null,
+      "credit": null,
+      "license": null
+    },
+    "additional": []
+  },
+  "learning_notes": [],
+  "source": {
+    "wikipedia_url": null,
+    "retrieved_at": null,
+    "notes": null
+  }
+}

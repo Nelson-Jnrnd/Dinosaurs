@@ -1,0 +1,95 @@
+{
+  "name": "Gallimimus",
+  "rank": "genus",
+  "meaning_of_name": "chicken mimic",
+  "short_description": "A large ostrich-like theropod from Late Cretaceous Mongolia.",
+  "classification": {
+    "main_group": "Theropod",
+    "subgroup": "Ornithomimosaur",
+    "family_or_clade": "Ornithomimidae"
+  },
+  "time": {
+    "period": "Late Cretaceous",
+    "epoch_or_stage": "Maastrichtian",
+    "age_mya": {
+      "from": 70.6,
+      "to": 66.0
+    }
+  },
+  "locations": [
+    {
+      "continent": "Asia",
+      "country": "Mongolia",
+      "region": "Gobi Desert / Nemegt Basin",
+      "formation": "Nemegt Formation"
+    }
+  ],
+  "size": {
+    "length_m": 6,
+    "height_m": 1.9,
+    "mass_kg": {
+      "min": 400,
+      "max": 490
+    },
+    "size_category": "large"
+  },
+  "body_plan": {
+    "posture": "bipedal",
+    "locomotion": "fast runner",
+    "body_type": "ostrich-like runner",
+    "notable_features": [
+      "long legs",
+      "long neck",
+      "small head",
+      "toothless beak",
+      "three-fingered hands"
+    ]
+  },
+  "diet": "probably omnivorous or herbivorous",
+  "ecology": {
+    "habitat": "river and floodplain environment",
+    "lifestyle": "fast-running forager that probably relied on speed",
+    "possible_behaviors": [
+      "fast running",
+      "foraging",
+      "possibly living in groups"
+    ]
+  },
+  "related_taxa": [
+    "Ornithomimus",
+    "Struthiomimus",
+    "Deinocheirus",
+    "Anserimimus"
+  ],
+  "tags": [
+    "Theropod",
+    "Ornithomimosaur",
+    "Late Cretaceous",
+    "Mongolia",
+    "Nemegt Formation",
+    "fast runner",
+    "bird-like dinosaur",
+    "toothless beak"
+  ],
+  "images": {
+    "main": {
+      "url": null,
+      "caption": null,
+      "source": null,
+      "credit": null,
+      "license": null
+    },
+    "additional": []
+  },
+  "learning_notes": [
+    "Gallimimus is a good example of an ostrich-like dinosaur body plan.",
+    "It shows that theropods were not all large predator-like animals.",
+    "Its toothless beak and long legs make it useful for thinking about diet and locomotion separately.",
+    "It connects well to the Nemegt Formation ecosystem of Late Cretaceous Mongolia."
+  ],
+  "source": {
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gallimimus",
+    "retrieved_at": "example profile; verify before using as final data",
+    "notes": "Example starter profile, not a fully verified extraction."
+  }
+}

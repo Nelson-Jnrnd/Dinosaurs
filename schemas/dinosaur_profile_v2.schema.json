@@ -1,0 +1,380 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dinosaur Learning Profile v2",
+  "type": "object",
+  "required": [
+    "name",
+    "rank",
+    "short_description",
+    "classification",
+    "time",
+    "locations",
+    "size",
+    "body_plan",
+    "diet",
+    "ecology",
+    "tags",
+    "learning_notes",
+    "source"
+  ],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "rank": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "genus, species, clade, formation, other"
+    },
+    "meaning_of_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "short_description": {
+      "type": "string"
+    },
+    "classification": {
+      "type": "object",
+      "properties": {
+        "main_group": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subgroup": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "family_or_clade": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "time": {
+      "type": "object",
+      "properties": {
+        "period": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "epoch_or_stage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age_mya": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Older bound in Ma"
+            },
+            "to": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Younger bound in Ma"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "continent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "country": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "region": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "formation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "size": {
+      "type": "object",
+      "properties": {
+        "length_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "height_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "mass_kg": {
+          "type": "object",
+          "properties": {
+            "min": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "max": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "size_category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "giant",
+            null
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "body_plan": {
+      "type": "object",
+      "properties": {
+        "posture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locomotion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "body_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notable_features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "diet": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ecology": {
+      "type": "object",
+      "properties": {
+        "habitat": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lifestyle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "possible_behaviors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "related_taxa": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "images": {
+      "type": "object",
+      "properties": {
+        "main": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "caption": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "credit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "license": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "additional": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "caption": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "credit": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "license": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "type": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "reconstruction, size chart, fossil photo, map, other"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "learning_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "wikipedia_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "retrieved_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
