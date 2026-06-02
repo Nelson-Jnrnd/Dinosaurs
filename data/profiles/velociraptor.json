@@ -1,0 +1,106 @@
+{
+  "name": "Velociraptor",
+  "rank": "genus",
+  "meaning_of_name": "swift thief",
+  "short_description": "A small feathered dromaeosaurid from Late Cretaceous Mongolia and China, about the size of a turkey — not the large scaly killer of Jurassic Park.",
+  "classification": {
+    "main_group": "Theropod",
+    "subgroup": "Dromaeosaurid",
+    "family_or_clade": "Dromaeosauridae"
+  },
+  "time": {
+    "period": "Late Cretaceous",
+    "epoch_or_stage": "Campanian",
+    "age_mya": {
+      "from": 75.0,
+      "to": 71.0
+    }
+  },
+  "locations": [
+    {
+      "continent": "Asia",
+      "country": "Mongolia",
+      "region": "Ömnögovi province, Gobi Desert",
+      "formation": "Djadochta Formation"
+    },
+    {
+      "continent": "Asia",
+      "country": "China",
+      "region": "Inner Mongolia",
+      "formation": "Bayan Mandahu Formation"
+    }
+  ],
+  "size": {
+    "length_m": 1.8,
+    "height_m": 0.5,
+    "mass_kg": {
+      "min": 14,
+      "max": 20
+    },
+    "size_category": "small"
+  },
+  "body_plan": {
+    "posture": "bipedal",
+    "locomotion": "cursorial runner",
+    "body_type": "feathered dromaeosaurid",
+    "notable_features": [
+      "long, low skull with distinctive upturned snout",
+      "enlarged sickle-shaped second toe claw (over 6.5 cm long)",
+      "feathers — quill knobs preserved on arm bones",
+      "long stiff tail with ossified tendons (used for balance)",
+      "three-fingered hands with strongly curved claws",
+      "relatively weak bite (304 N) compared to larger dromaeosaurids"
+    ]
+  },
+  "diet": "carnivore — active predator and opportunistic scavenger",
+  "ecology": {
+    "habitat": "arid to semi-arid sand dune environment with episodic sandstorms (Djadochta Formation)",
+    "lifestyle": "cursorial predator; elongated snout suggests selective feeding on small, fast prey; possibly nocturnal based on scleral ring analysis; opportunistic scavenger",
+    "possible_behaviors": [
+      "raptor prey restraint: leaping onto prey and pinning it with sickle claws, like modern hawks and eagles",
+      "scavenging carrion during droughts or when injured",
+      "brooding eggs with feathered arms",
+      "flapping arms for balance while restraining struggling prey"
+    ]
+  },
+  "related_taxa": [
+    "Deinonychus",
+    "Dromaeosaurus",
+    "Utahraptor",
+    "Microraptor",
+    "Tsaagan",
+    "Linheraptor"
+  ],
+  "tags": [
+    "Theropod",
+    "Dromaeosaurid",
+    "Late Cretaceous",
+    "Mongolia",
+    "Djadochta Formation",
+    "feathered",
+    "sickle claw",
+    "small predator",
+    "Jurassic Park"
+  ],
+  "images": {
+    "main": {
+      "url": null,
+      "caption": "Mounted V. mongoliensis cast, Royal Belgian Institute of Natural Sciences",
+      "source": "https://en.wikipedia.org/wiki/Velociraptor",
+      "credit": null,
+      "license": null
+    },
+    "additional": []
+  },
+  "learning_notes": [
+    "The Jurassic Park 'raptors' were actually modeled on Deinonychus — Michael Crichton admitted this to the discoverer of Deinonychus and said he chose the name Velociraptor only because it sounded more dramatic. Real Velociraptor was roughly turkey-sized.",
+    "Quill knobs are preserved on the arm bones of at least one specimen, directly evidencing large feathers — these were probably used for display, brooding, or wing-assisted slope running, not flight.",
+    "The sickle claw was almost certainly not a slashing weapon; the 'raptor prey restraint' model (2011) proposes it was used like a hawk's talons — leaping onto prey, pinning it with body weight, and gripping while feeding on the live animal.",
+    "The 'Fighting Dinosaurs' specimen (found 1971) preserves a Velociraptor locked in combat with a Protoceratops, likely buried alive by a sandstorm — one of the most famous single fossils in paleontology."
+  ],
+  "source": {
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Velociraptor",
+    "retrieved_at": "2026-06-02",
+    "notes": "Extracted from Wikipedia PDF provided by user (31 pages). Size figures for V. mongoliensis; V. osmolskae from China is a second species whose placement in the genus is under review."
+  }
+}

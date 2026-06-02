@@ -19,6 +19,23 @@ Possible next dinosaur:
 
 ---
 
+### 2026-06-02 — Velociraptor
+
+Learned:
+- The Jurassic Park "raptors" were deliberately modeled on Deinonychus — Crichton admitted this and said he only used the name Velociraptor because it sounded more dramatic. Real Velociraptor was roughly turkey-sized (~14–20 kg).
+- Feathers are directly confirmed by quill knobs on its arm bones; and the "raptor prey restraint" model (Fowler 2011) suggests the sickle claw worked like a hawk's talon — pinning prey by body weight, not slashing it.
+- The "Fighting Dinosaurs" specimen (1971) preserves a Velociraptor and Protoceratops locked in actual combat, both likely buried alive by a collapsing sand dune — it is one of the most extraordinary fossils ever found.
+
+Follow-up question:
+- How do we actually measure scleral ring dimensions to infer day/night activity, and how reliable is that method?
+
+Possible next dinosaur:
+- Protoceratops (Fighting Dinosaurs victim — a good contrast in body plan)
+- Deinonychus (the "real" Jurassic Park raptor — how does it actually compare?)
+- Microraptor (small feathered relative with four wings — key for bird origin debate)
+
+---
+
 ### 2026-06-01 — Apatosaurus
 
 Learned:
